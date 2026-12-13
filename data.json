@@ -1,0 +1,499 @@
+{
+  "channel": {
+    "name": "Moon Noir",
+    "handle": "@MoonNoirON",
+    "updatedAt": "2026-12-13 13:51 UTC",
+    "youtubeSubs": 52,
+    "facebookFollowers": 52,
+    "instagramFollowers": 70,
+    "audienceNote": "YT 16,849 vistas (52 subs) · FB 52 seg · IG 70 seg · Actualizado 2026-12-13 13:51 UTC",
+    "youtubeTotalViews": 16849
+  },
+  "videos": [
+    {
+      "id": "yt-7tqXvIuKr1U",
+      "ytId": "7tqXvIuKr1U",
+      "title": "El caso de Marisela Escobedo: la madre que nunca se rindió",
+      "format": "Short 9:16 · 0:56",
+      "era": "True Crime Real",
+      "date": "2026-12-13",
+      "status": "NUEVO",
+      "yt": {
+        "views": 2241,
+        "stayed": null,
+        "avd": null,
+        "likes": 15,
+        "comments": 2
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Sincronizado automáticamente vía YouTube Data API v3"
+    },
+    {
+      "id": "canserbero-2026",
+      "title": "El caso misterioso de Canserbero",
+      "format": "Short 9:16 · 1:10",
+      "era": "True Crime Real",
+      "date": "2026-12-09",
+      "status": "RÉCORD YT",
+      "yt": {
+        "views": 2862,
+        "stayed": 55.5,
+        "avd": null,
+        "likes": 41,
+        "comments": 1
+      },
+      "fb": {
+        "views": 201,
+        "shares": 0,
+        "comments": 1,
+        "likes": 8
+      },
+      "ig": {
+        "views": 208,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "#1 histórico en YT (2,748 vistas, 18.6h, 430 Búsqueda) · IG frenado por aviso +18 · FB 18s medio",
+      "ytId": "YDvjR9vzD_s"
+    },
+    {
+      "id": "yt-pvylFuZqlH8",
+      "ytId": "pvylFuZqlH8",
+      "title": "La familia que cenaba arriba mientras ocultaba vecinos en el sótano",
+      "format": "Short 9:16 · 1:10",
+      "era": "True Crime Real",
+      "date": "2026-12-07",
+      "status": "NUEVO",
+      "yt": {
+        "views": 2150,
+        "stayed": null,
+        "avd": null,
+        "likes": 23,
+        "comments": 1
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Sincronizado automáticamente vía YouTube Data API v3"
+    },
+    {
+      "id": "clan-puccio-v2",
+      "title": "El Clan Puccio (v2 Forense)",
+      "format": "Short 9:16 · 60fps",
+      "era": "True Crime Real",
+      "date": "2026-12-07",
+      "status": "PUBLICADO",
+      "yt": {
+        "views": 2150,
+        "stayed": null,
+        "avd": null,
+        "likes": 0,
+        "comments": 0
+      },
+      "fb": {
+        "views": 297,
+        "shares": 0,
+        "comments": 0,
+        "likes": 4
+      },
+      "ig": {
+        "views": 1567,
+        "shares": 1,
+        "comments": 0,
+        "likes": 35
+      },
+      "notes": "TOP 3 YT (2,150 vistas, 13.5h) · IG 1,567 (39s medio) · FB 297"
+    },
+    {
+      "id": "lindsay-promo",
+      "title": "11 jurados votaron NO CULPABLE (Promo Lindsay)",
+      "format": "Short 9:16 · 0:55",
+      "era": "True Crime Real",
+      "date": "2026-12-06",
+      "status": "PUBLICADO YT",
+      "yt": {
+        "views": 1074,
+        "stayed": null,
+        "avd": 40.9,
+        "likes": 4,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "4 de 10 en 11.5h · 40.9% AVD (~22.5s) · Solo YouTube para empujar al doc 16:9",
+      "ytId": "_3UMZvoJnTc"
+    },
+    {
+      "id": "lindsay-doc",
+      "title": "¿Cómo quedó el caso de Lindsay Clancy? (16:9)",
+      "format": "Largo 16:9 · 8:03",
+      "era": "True Crime Real",
+      "date": "2026-12-06",
+      "status": "PUBLICADO YT",
+      "yt": {
+        "views": 10,
+        "stayed": null,
+        "avd": null,
+        "likes": 0,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "346 impresiones · 1.73% CTR · Caso poco buscado en español",
+      "ytId": "76XhJNWorM4"
+    },
+    {
+      "id": "alcatraz-1962",
+      "title": "El escape de Alcatraz solo con cucharas",
+      "format": "Short 9:16 · 0:37",
+      "era": "True Crime Real",
+      "date": "2026-12-03",
+      "status": "PUBLICADO",
+      "yt": {
+        "views": 1604,
+        "stayed": 42.2,
+        "avd": 60.0,
+        "likes": 13,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "92% VE · Retención interna buena, frenó por Frame 0 sin rostro y tema muy repetido",
+      "ytId": "0F-YHYj7AOQ"
+    },
+    {
+      "id": "edmund-kemper",
+      "title": "El recluso de los audiolibros (Edmund Kemper)",
+      "format": "Short 9:16 · 0:38",
+      "era": "True Crime Real",
+      "date": "2026-12-01",
+      "status": "RÉCORD",
+      "yt": {
+        "views": 2529,
+        "stayed": 62.1,
+        "avd": 65.5,
+        "likes": 26,
+        "comments": 0
+      },
+      "fb": {
+        "views": 5663,
+        "shares": 2,
+        "comments": 1,
+        "likes": 79
+      },
+      "ig": {
+        "views": 6800,
+        "shares": 3,
+        "comments": 0,
+        "likes": 180
+      },
+      "notes": "14,863 vistas totales (YT 2.4K + FB 5.66K + IG 6.8K) · +59 seguidores en 12h entre IG (43) y FB (16)",
+      "ytId": "30zLwvCP4z0"
+    },
+    {
+      "id": "charro-negro",
+      "title": "Nunca aceptes una moneda... (Charro Negro)",
+      "format": "Short 9:16 · 0:56",
+      "era": "Terror IA",
+      "date": "2026-11-29",
+      "status": "PUBLICADO",
+      "yt": {
+        "views": 1351,
+        "stayed": null,
+        "avd": null,
+        "likes": 42,
+        "comments": 1
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Último test IA · Confirmó cambio obligatorio a casos reales",
+      "ytId": "LndDiDQLXMo"
+    },
+    {
+      "id": "regla-campo",
+      "title": "Nunca abras la puerta de noche (Regla del campo)",
+      "format": "Short 9:16 · 0:54",
+      "era": "Terror IA",
+      "date": "2026-11-27",
+      "status": "PUBLICADO",
+      "yt": {
+        "views": 1237,
+        "stayed": 37.2,
+        "avd": null,
+        "likes": 23,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0
+      },
+      "notes": "+6 suscriptores · Techo del formato IA"
+    },
+    {
+      "id": "carretera-a616",
+      "title": "Nunca te detengas en la carretera (A616)",
+      "format": "Short 9:16 · 0:36",
+      "era": "Misterio / IA",
+      "date": "2026-11-24",
+      "status": "PUBLICADO",
+      "yt": {
+        "views": 1124,
+        "stayed": 27.3,
+        "avd": null,
+        "likes": 22,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0
+      },
+      "notes": "40% VE / 16% MX"
+    },
+    {
+      "id": "ninos-sin-ojos",
+      "title": "Si estos niños tocan tu ventana...",
+      "format": "Short 9:16",
+      "era": "Terror IA",
+      "date": "2026-11-23",
+      "status": "PUBLICADO",
+      "yt": {
+        "views": 1164,
+        "stayed": null,
+        "avd": null,
+        "likes": 47,
+        "comments": 2
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Buen engagement de likes en terror blando, pero sin segunda ola"
+    },
+    {
+      "id": "los-mimicos",
+      "title": "Nunca respondas si escuchas tu nombre",
+      "format": "Short 9:16",
+      "era": "Terror IA",
+      "date": "2026-11-22",
+      "status": "PUBLICADO",
+      "yt": {
+        "views": 1351,
+        "stayed": null,
+        "avd": null,
+        "likes": 42,
+        "comments": 1
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Techo anterior antes de Kemper"
+    },
+    {
+      "id": "yt-siWrC24Qh6M",
+      "ytId": "siWrC24Qh6M",
+      "title": "El extraño que todos ven en la parálisis del sueño",
+      "format": "Short 9:16 · 1:06",
+      "era": "True Crime Real",
+      "date": "2026-11-21",
+      "status": "NUEVO",
+      "yt": {
+        "views": 1164,
+        "stayed": null,
+        "avd": null,
+        "likes": 30,
+        "comments": 3
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Sincronizado automáticamente vía YouTube Data API v3"
+    },
+    {
+      "id": "yt-zREg1dDHhBc",
+      "ytId": "zREg1dDHhBc",
+      "title": "El segundo exacto en que descubrió en vivo que la policía lo atrapó",
+      "format": "Short 9:16 · 0:59",
+      "era": "True Crime Real",
+      "date": "2026-11-21",
+      "status": "NUEVO",
+      "yt": {
+        "views": 172,
+        "stayed": null,
+        "avd": null,
+        "likes": 7,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Sincronizado automáticamente vía YouTube Data API v3"
+    },
+    {
+      "id": "stephen-mcdaniel",
+      "title": "Stephen McDaniel",
+      "format": "Short 9:16",
+      "era": "True Crime Real",
+      "date": "2026-11-21",
+      "status": "PUBLICADO",
+      "yt": {
+        "views": 172,
+        "stayed": null,
+        "avd": null,
+        "likes": 7,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Primeros días del canal"
+    },
+    {
+      "id": "yt-TcGbjA4mcZ4",
+      "ytId": "TcGbjA4mcZ4",
+      "title": "El crimen de Hollywood sin culpables. La Dalia Negra",
+      "format": "Short 9:16 · 1:06",
+      "era": "True Crime Real",
+      "date": "2026-11-19",
+      "status": "NUEVO",
+      "yt": {
+        "views": 142,
+        "stayed": null,
+        "avd": null,
+        "likes": 7,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Sincronizado automáticamente vía YouTube Data API v3"
+    }
+  ]
+}
