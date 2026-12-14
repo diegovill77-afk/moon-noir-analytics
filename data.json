@@ -2,14 +2,44 @@
   "channel": {
     "name": "Moon Noir",
     "handle": "@MoonNoirON",
-    "updatedAt": "2026-12-14 22:11 UTC",
+    "updatedAt": "2026-12-14 23:04 UTC",
     "youtubeSubs": 53,
     "facebookFollowers": 52,
     "instagramFollowers": 76,
-    "audienceNote": "YT 19,781 vistas (53 subs) · FB 52 seg · IG 76 seg · Actualizado 2026-12-14 22:11 UTC",
+    "audienceNote": "YT 19,781 vistas (53 subs) · FB 52 seg · IG 76 seg · Actualizado 2026-12-14 23:04 UTC",
     "youtubeTotalViews": 19781
   },
   "videos": [
+    {
+      "id": "yt-AXVIVgdoAUo",
+      "ytId": "AXVIVgdoAUo",
+      "title": "Envenenó a 3 amigas con té… y salió libre a la TV",
+      "format": "Short 9:16 · 0:40",
+      "era": "True Crime Real",
+      "date": "2026-12-14",
+      "status": "NUEVO",
+      "yt": {
+        "views": 0,
+        "stayed": null,
+        "avd": null,
+        "likes": 0,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Sincronizado automáticamente vía YouTube Data API v3",
+      "igId": "18122227100055914"
+    },
     {
       "id": "yt-7tqXvIuKr1U",
       "ytId": "7tqXvIuKr1U",
@@ -19,7 +49,7 @@
       "date": "2026-12-13",
       "status": "RÉCORD YT",
       "yt": {
-        "views": 2941,
+        "views": 2935,
         "stayed": null,
         "avd": null,
         "likes": 18,
@@ -34,8 +64,8 @@
       "ig": {
         "views": 1816,
         "shares": 0,
-        "comments": 3,
-        "likes": 36
+        "comments": 2,
+        "likes": 31
       },
       "notes": "#1 histórico en YT (2,941 vistas) · IG sin +18 (1,816 vistas, 1,112 espectadores = 1.63x re-watch) · FB estancado en 315 (11s medio, caída brutal en 0:04 sobre 56s)",
       "igId": "18113981129633319"
@@ -48,7 +78,7 @@
       "date": "2026-12-09",
       "status": "RÉCORD YT",
       "yt": {
-        "views": 2879,
+        "views": 2882,
         "stayed": 55.5,
         "avd": null,
         "likes": 42,
