@@ -1,4 +1,4 @@
-name: Sync Moon Noir YouTube Stats
+name: Sync Moon Noir Stats (YT + IG)
 
 on:
   schedule:
@@ -20,10 +20,12 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Sync YouTube Data API v3 stats
+      - name: Sync YouTube + Instagram stats
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YOUTUBE_HANDLE: MoonNoirON
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python scripts/sync_stats.py
 
       - name: Commit updated data.json
@@ -31,4 +33,4 @@ jobs:
           git config user.name "Moon Noir Bot"
           git config user.email "bot@moonnoir.local"
           git add data.json
-          git diff --cached --quiet || (git commit -m "chore: auto-sync YouTube stats" && git push)
+          git diff --cached --quiet || (git commit -m "chore: auto-sync YT + IG stats" && git push)

@@ -39,6 +39,18 @@ def norm_title(s):
         s = s.replace(a, b)
     return re.sub(r"[^a-z0-9 ]+", " ", s).strip()
 
+def find_matching_video(existing, title, date_str, is_short=True):
+    tn = norm_title(title)
+    t_words = set(w for w in tn.split() if len(w) >= 5)
+    for ex in existing:
+        en = norm_title(ex.get("title", ""))
+        e_words = set(w for w in en.split() if len(w) >= 5)
+        if tn == en or (t_words and e_words and len(t_words & e_words) >= 1 and ex.get("date", "")[:7] == (date_str or "")[:7]):
+            ex_is_short = "short" in (ex.get("format", "").lower())
+            if ex_is_short == is_short:
+                return ex
+    return None
+
 def sync_youtube(api_key, handle, data):
     q = urllib.parse.urlencode({
         "part": "snippet,statistics,contentDetails",
@@ -58,7 +70,6 @@ def sync_youtube(api_key, handle, data):
     video_count = int(stats.get("videoCount", 0))
     print(f"[YouTube LIVE] {ch['snippet']['title']} (@{handle}) | Subs: {subs} | Total Views: {total_views:,} | Videos: {video_count}")
 
-    # Fetch up to 50 latest uploads
     q_pl = urllib.parse.urlencode({
         "part": "contentDetails",
         "playlistId": uploads_pl,
@@ -92,40 +103,26 @@ def sync_youtube(api_key, handle, data):
                 "comments": int(st.get("commentCount", 0)),
             })
 
-    # Merge into data.json
     data["channel"]["youtubeSubs"] = subs
     data["channel"]["youtubeTotalViews"] = total_views
     data["channel"]["updatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
     existing = data.get("videos", [])
-    matched_idx = set()
     for yv in yt_videos:
-        yn = norm_title(yv["title"])
-        # Match by ytId or fuzzy title/keyword overlap
-        best_i = None
-        for idx, ex in enumerate(existing):
-            if ex.get("ytId") == yv["ytId"]:
-                best_i = idx
+        ex = None
+        for cand in existing:
+            if cand.get("ytId") == yv["ytId"]:
+                ex = cand
                 break
-            en = norm_title(ex.get("title", ""))
-            # Keyword check (e.g. canserbero, puccio, kemper, lindsay, alcatraz, marisela, yiya)
-            yt_words = set(w for w in yn.split() if len(w) >= 5)
-            ex_words = set(w for w in en.split() if len(w) >= 5)
-            if (yt_words and ex_words and len(yt_words & ex_words) >= 1 and ex.get("date", "")[:7] == yv["date"][:7]) or yn == en:
-                # Distinguish Lindsay promo short vs long-form doc
-                ex_is_short = "short" in (ex.get("format", "").lower())
-                if ex_is_short == yv["isShort"]:
-                    best_i = idx
-                    break
-        if best_i is not None:
-            matched_idx.add(best_i)
-            ex = existing[best_i]
+        if ex is None:
+            ex = find_matching_video(existing, yv["title"], yv["date"], yv["isShort"])
+
+        if ex is not None:
             ex["ytId"] = yv["ytId"]
             ex["yt"]["views"] = yv["views"]
             ex["yt"]["likes"] = yv["likes"]
             ex["yt"]["comments"] = yv["comments"]
         else:
-            # Add newly published video automatically at the top!
             fmt = f"Short 9:16 · {yv['durStr']}" if yv["isShort"] else f"Largo 16:9 · {yv['durStr']}"
             existing.insert(0, {
                 "id": f"yt-{yv['ytId']}",
@@ -141,7 +138,6 @@ def sync_youtube(api_key, handle, data):
                 "notes": "Sincronizado automáticamente vía YouTube Data API v3"
             })
 
-    # Sort videos by date descending
     existing.sort(key=lambda x: x.get("date", ""), reverse=True)
     data["videos"] = existing
 
@@ -155,17 +151,44 @@ def sync_meta(token, fb_page_id, ig_user_id, data):
         print("\n[Meta Graph API] Pendiente de configurar META_ACCESS_TOKEN en .env")
         return
     if fb_page_id:
-        q = urllib.parse.urlencode({"fields": "followers_count,fan_count,name", "access_token": token})
-        fb = http_get_json(f"https://graph.facebook.com/v21.0/{fb_page_id}?{q}")
-        if "followers_count" in fb:
-            data["channel"]["facebookFollowers"] = int(fb["followers_count"])
-            print(f"[Facebook LIVE] {fb.get('name')} | Seguidores: {fb['followers_count']}")
+        try:
+            q = urllib.parse.urlencode({"fields": "followers_count,fan_count,name", "access_token": token})
+            fb = http_get_json(f"https://graph.facebook.com/v21.0/{fb_page_id}?{q}")
+            if "followers_count" in fb:
+                data["channel"]["facebookFollowers"] = int(fb["followers_count"])
+                print(f"[Facebook LIVE] {fb.get('name')} | Seguidores: {fb['followers_count']}")
+        except Exception as e:
+            print(f"[Facebook WARN] {e}")
+
     if ig_user_id:
-        q = urllib.parse.urlencode({"fields": "followers_count,username,media_count", "access_token": token})
-        ig = http_get_json(f"https://graph.facebook.com/v21.0/{ig_user_id}?{q}")
-        if "followers_count" in ig:
-            data["channel"]["instagramFollowers"] = int(ig["followers_count"])
-            print(f"[Instagram LIVE] @{ig.get('username')} | Seguidores: {ig['followers_count']} | Posts: {ig.get('media_count')}")
+        try:
+            q = urllib.parse.urlencode({"fields": "followers_count,username,media_count", "access_token": token})
+            ig = http_get_json(f"https://graph.facebook.com/v21.0/{ig_user_id}?{q}")
+            if "followers_count" in ig:
+                data["channel"]["instagramFollowers"] = int(ig["followers_count"])
+                print(f"\n[Instagram LIVE] @{ig.get('username')} | Seguidores: {ig['followers_count']} | Reels/Posts: {ig.get('media_count')}")
+
+            qm = urllib.parse.urlencode({
+                "fields": "id,caption,media_type,media_product_type,timestamp,like_count,comments_count,permalink",
+                "limit": 25,
+                "access_token": token
+            })
+            media_res = http_get_json(f"https://graph.facebook.com/v21.0/{ig_user_id}/media?{qm}")
+            existing = data.get("videos", [])
+            print("--- REELS EN VIVO (Instagram Graph API) ---")
+            for m in media_res.get("data", []):
+                cap = (m.get("caption") or "").splitlines()[0].strip()
+                dt = (m.get("timestamp") or "")[:10]
+                likes = int(m.get("like_count", 0))
+                coms = int(m.get("comments_count", 0))
+                print(f"  [{dt}] {likes:>3} likes | {coms:>2} com | {cap[:65]}")
+                ex = find_matching_video(existing, cap, dt, is_short=True)
+                if ex is not None:
+                    ex["igId"] = m["id"]
+                    ex["ig"]["likes"] = likes
+                    ex["ig"]["comments"] = coms
+        except Exception as e:
+            print(f"[Instagram WARN] {e}")
 
 def main():
     env = load_env()
@@ -179,7 +202,6 @@ def main():
 
     sync_meta(env.get("META_ACCESS_TOKEN", ""), env.get("FB_PAGE_ID", ""), env.get("IG_USER_ID", ""), data)
 
-    # Refresh audience note summary
     ch = data["channel"]
     ch["audienceNote"] = (
         f"YT {ch.get('youtubeTotalViews', 0):,} vistas ({ch.get('youtubeSubs', 0)} subs) · "

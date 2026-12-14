@@ -34,10 +34,11 @@
       "ig": {
         "views": 1700,
         "shares": 0,
-        "comments": 0,
-        "likes": 0
+        "comments": 2,
+        "likes": 31
       },
-      "notes": "#1 histórico en YT (2,894 vistas) · IG recuperado sin +18 (1,700) · FB frenado <300 por durar 56s"
+      "notes": "#1 histórico en YT (2,894 vistas) · IG recuperado sin +18 (1,700) · FB frenado <300 por durar 56s",
+      "igId": "18113981129633319"
     },
     {
       "id": "canserbero-2026",
@@ -66,7 +67,8 @@
         "likes": 0
       },
       "notes": "#1 histórico en YT (2,748 vistas, 18.6h, 430 Búsqueda) · IG frenado por aviso +18 · FB 18s medio",
-      "ytId": "YDvjR9vzD_s"
+      "ytId": "YDvjR9vzD_s",
+      "igId": "18204577546385293"
     },
     {
       "id": "yt-pvylFuZqlH8",
@@ -121,9 +123,10 @@
         "views": 1567,
         "shares": 1,
         "comments": 0,
-        "likes": 35
+        "likes": 36
       },
-      "notes": "TOP 3 YT (2,150 vistas, 13.5h) · IG 1,567 (39s medio) · FB 297"
+      "notes": "TOP 3 YT (2,150 vistas, 13.5h) · IG 1,567 (39s medio) · FB 297",
+      "igId": "18124108042763964"
     },
     {
       "id": "lindsay-promo",
@@ -236,10 +239,11 @@
         "views": 6800,
         "shares": 3,
         "comments": 0,
-        "likes": 180
+        "likes": 265
       },
       "notes": "14,863 vistas totales (YT 2.4K + FB 5.66K + IG 6.8K) · +59 seguidores en 12h entre IG (43) y FB (16)",
-      "ytId": "30zLwvCP4z0"
+      "ytId": "30zLwvCP4z0",
+      "igId": "18111713597460111"
     },
     {
       "id": "charro-negro",
