@@ -17,7 +17,7 @@
       "format": "Short 9:16 · 0:40",
       "era": "True Crime Real",
       "date": "2026-12-14",
-      "status": "NUEVO",
+      "status": "ACTIVO v3",
       "yt": {
         "views": 1082,
         "stayed": null,
@@ -26,18 +26,18 @@
         "comments": 0
       },
       "fb": {
-        "views": 0,
-        "shares": 0,
+        "views": 2124,
+        "shares": 1,
         "comments": 0,
-        "likes": 0
+        "likes": 7
       },
       "ig": {
-        "views": 0,
+        "views": 1202,
         "shares": 0,
         "comments": 0,
         "likes": 43
       },
-      "notes": "Sincronizado automáticamente vía YouTube Data API v3",
+      "notes": "Primer Short v3 (40s) · FB rompió racha <300: 2,124 vistas en 15h (1,458 esp., 19s AVD = 48.5%, 629 rep 15s) · IG 1,202 vistas (834 alcance, 50 int., +4 seg, audiencia 25-54+)",
       "igId": "18122227100055914"
     },
     {
