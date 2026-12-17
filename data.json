@@ -2,14 +2,43 @@
   "channel": {
     "name": "Moon Noir",
     "handle": "@MoonNoirON",
-    "updatedAt": "2026-12-16 18:36 UTC",
-    "youtubeSubs": 53,
+    "updatedAt": "2026-12-17 00:47 UTC",
+    "youtubeSubs": 55,
     "facebookFollowers": 52,
     "instagramFollowers": 81,
-    "audienceNote": "YT 21,566 vistas (53 subs) · FB 52 seg · IG 81 seg · Actualizado 2026-12-16 18:36 UTC",
+    "audienceNote": "YT 21,566 vistas (55 subs) · FB 52 seg · IG 81 seg · Actualizado 2026-12-17 00:47 UTC",
     "youtubeTotalViews": 21566
   },
   "videos": [
+    {
+      "id": "yt-AWXtI89JNRY",
+      "ytId": "AWXtI89JNRY",
+      "title": "Murió por infiel… y la cámara lo grabó todo",
+      "format": "Short 9:16 · 0:32",
+      "era": "True Crime Real",
+      "date": "2026-12-16",
+      "status": "NUEVO",
+      "yt": {
+        "views": 533,
+        "stayed": null,
+        "avd": null,
+        "likes": 11,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Sincronizado automáticamente vía YouTube Data API v3"
+    },
     {
       "id": "yt-AXVIVgdoAUo",
       "ytId": "AXVIVgdoAUo",
@@ -19,7 +48,7 @@
       "date": "2026-12-14",
       "status": "ACTIVO v3",
       "yt": {
-        "views": 1673,
+        "views": 1683,
         "stayed": null,
         "avd": null,
         "likes": 12,
@@ -49,7 +78,7 @@
       "date": "2026-12-13",
       "status": "RÉCORD YT",
       "yt": {
-        "views": 3007,
+        "views": 3009,
         "stayed": null,
         "avd": null,
         "likes": 18,
@@ -78,7 +107,7 @@
       "date": "2026-12-09",
       "status": "RÉCORD YT",
       "yt": {
-        "views": 2898,
+        "views": 2902,
         "stayed": 55.5,
         "avd": null,
         "likes": 43,
