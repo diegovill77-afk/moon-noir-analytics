@@ -2,14 +2,43 @@
   "channel": {
     "name": "Moon Noir",
     "handle": "@MoonNoirON",
-    "updatedAt": "2026-12-20 18:41 UTC",
+    "updatedAt": "2026-12-21 01:05 UTC",
     "youtubeSubs": 59,
     "facebookFollowers": 52,
     "instagramFollowers": 81,
-    "audienceNote": "YT 28,668 vistas (59 subs) · FB 52 seg · IG 81 seg · Actualizado 2026-12-20 18:41 UTC",
+    "audienceNote": "YT 28,668 vistas (59 subs) · FB 52 seg · IG 81 seg · Actualizado 2026-12-21 01:05 UTC",
     "youtubeTotalViews": 28668
   },
   "videos": [
+    {
+      "id": "yt-5U67bUTpfG4",
+      "ytId": "5U67bUTpfG4",
+      "title": "Saltó sobre la jueza y le costó 65 años de cárcel",
+      "format": "Short 9:16 · 0:34",
+      "era": "True Crime Real",
+      "date": "2026-12-20",
+      "status": "NUEVO",
+      "yt": {
+        "views": 909,
+        "stayed": null,
+        "avd": null,
+        "likes": 18,
+        "comments": 1
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Sincronizado automáticamente vía YouTube Data API v3"
+    },
     {
       "id": "yt-AWXtI89JNRY",
       "ytId": "AWXtI89JNRY",
@@ -19,7 +48,7 @@
       "date": "2026-12-16",
       "status": "NUEVO",
       "yt": {
-        "views": 2964,
+        "views": 2969,
         "stayed": null,
         "avd": null,
         "likes": 30,
@@ -107,7 +136,7 @@
       "date": "2026-12-09",
       "status": "RÉCORD YT",
       "yt": {
-        "views": 2932,
+        "views": 2936,
         "stayed": 55.5,
         "avd": null,
         "likes": 43,
@@ -224,7 +253,7 @@
       "date": "2026-12-06",
       "status": "PUBLICADO YT",
       "yt": {
-        "views": 11,
+        "views": 12,
         "stayed": null,
         "avd": null,
         "likes": 0,
