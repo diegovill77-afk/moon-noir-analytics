@@ -2,14 +2,43 @@
   "channel": {
     "name": "Moon Noir",
     "handle": "@MoonNoirON",
-    "updatedAt": "2026-12-22 18:40 UTC",
-    "youtubeSubs": 60,
+    "updatedAt": "2026-12-23 00:47 UTC",
+    "youtubeSubs": 61,
     "facebookFollowers": 52,
     "instagramFollowers": 81,
-    "audienceNote": "YT 31,911 vistas (60 subs) · FB 52 seg · IG 81 seg · Actualizado 2026-12-22 18:40 UTC",
+    "audienceNote": "YT 31,911 vistas (61 subs) · FB 52 seg · IG 81 seg · Actualizado 2026-12-23 00:47 UTC",
     "youtubeTotalViews": 31911
   },
   "videos": [
+    {
+      "id": "yt-PzPZlZmZexI",
+      "ytId": "PzPZlZmZexI",
+      "title": "Quisieron abusar de su poder policial y terminaron renunciando.",
+      "format": "Short 9:16 · 0:37",
+      "era": "True Crime Real",
+      "date": "2026-12-22",
+      "status": "NUEVO",
+      "yt": {
+        "views": 301,
+        "stayed": null,
+        "avd": null,
+        "likes": 5,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Sincronizado automáticamente vía YouTube Data API v3"
+    },
     {
       "id": "yt-5U67bUTpfG4",
       "ytId": "5U67bUTpfG4",
@@ -19,7 +48,7 @@
       "date": "2026-12-20",
       "status": "NUEVO",
       "yt": {
-        "views": 2913,
+        "views": 2920,
         "stayed": null,
         "avd": null,
         "likes": 21,
