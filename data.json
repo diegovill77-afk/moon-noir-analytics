@@ -2,11 +2,11 @@
   "channel": {
     "name": "Moon Noir",
     "handle": "@MoonNoirON",
-    "updatedAt": "2026-12-23 18:42 UTC",
-    "youtubeSubs": 63,
+    "updatedAt": "2026-12-24 00:45 UTC",
+    "youtubeSubs": 64,
     "facebookFollowers": 52,
     "instagramFollowers": 81,
-    "audienceNote": "YT 33,432 vistas (63 subs) · FB 52 seg · IG 81 seg · Actualizado 2026-12-23 18:42 UTC",
+    "audienceNote": "YT 33,432 vistas (64 subs) · FB 52 seg · IG 81 seg · Actualizado 2026-12-24 00:45 UTC",
     "youtubeTotalViews": 33432
   },
   "videos": [
@@ -19,7 +19,7 @@
       "date": "2026-12-22",
       "status": "NUEVO",
       "yt": {
-        "views": 1643,
+        "views": 1752,
         "stayed": null,
         "avd": null,
         "likes": 33,
@@ -48,7 +48,7 @@
       "date": "2026-12-20",
       "status": "NUEVO",
       "yt": {
-        "views": 2946,
+        "views": 2950,
         "stayed": null,
         "avd": null,
         "likes": 21,
