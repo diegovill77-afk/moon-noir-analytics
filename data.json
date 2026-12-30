@@ -2,14 +2,43 @@
   "channel": {
     "name": "Moon Noir",
     "handle": "@MoonNoirON",
-    "updatedAt": "2026-12-29 18:42 UTC",
-    "youtubeSubs": 74,
+    "updatedAt": "2026-12-30 00:44 UTC",
+    "youtubeSubs": 76,
     "facebookFollowers": 52,
     "instagramFollowers": 81,
-    "audienceNote": "YT 39,573 vistas (74 subs) · FB 52 seg · IG 81 seg · Actualizado 2026-12-29 18:42 UTC",
+    "audienceNote": "YT 39,573 vistas (76 subs) · FB 52 seg · IG 81 seg · Actualizado 2026-12-30 00:44 UTC",
     "youtubeTotalViews": 39573
   },
   "videos": [
+    {
+      "id": "yt-eo41YFiQbB0",
+      "ytId": "eo41YFiQbB0",
+      "title": "El imitador real de Dexter.",
+      "format": "Short 9:16 · 0:35",
+      "era": "True Crime Real",
+      "date": "2026-12-29",
+      "status": "NUEVO",
+      "yt": {
+        "views": 624,
+        "stayed": null,
+        "avd": null,
+        "likes": 16,
+        "comments": 0
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Sincronizado automáticamente vía YouTube Data API v3"
+    },
     {
       "id": "yt-QdKI2UOR6H0",
       "ytId": "QdKI2UOR6H0",
@@ -19,7 +48,7 @@
       "date": "2026-12-26",
       "status": "NUEVO",
       "yt": {
-        "views": 5226,
+        "views": 5244,
         "stayed": null,
         "avd": null,
         "likes": 49,
@@ -77,7 +106,7 @@
       "date": "2026-12-20",
       "status": "NUEVO",
       "yt": {
-        "views": 3004,
+        "views": 3005,
         "stayed": null,
         "avd": null,
         "likes": 21,
