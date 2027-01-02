@@ -2,14 +2,43 @@
   "channel": {
     "name": "Moon Noir",
     "handle": "@MoonNoirON",
-    "updatedAt": "2027-01-01 18:38 UTC",
-    "youtubeSubs": 77,
+    "updatedAt": "2027-01-02 00:43 UTC",
+    "youtubeSubs": 79,
     "facebookFollowers": 52,
     "instagramFollowers": 81,
-    "audienceNote": "YT 41,301 vistas (77 subs) · FB 52 seg · IG 81 seg · Actualizado 2027-01-01 18:38 UTC",
+    "audienceNote": "YT 41,301 vistas (79 subs) · FB 52 seg · IG 81 seg · Actualizado 2027-01-02 00:43 UTC",
     "youtubeTotalViews": 41301
   },
   "videos": [
+    {
+      "id": "yt-zcOblBZvRMY",
+      "ytId": "zcOblBZvRMY",
+      "title": "Vivió 9 meses escondido en el techo sin que nadie lo viera",
+      "format": "Short 9:16 · 0:34",
+      "era": "True Crime Real",
+      "date": "2027-01-01",
+      "status": "NUEVO",
+      "yt": {
+        "views": 823,
+        "stayed": null,
+        "avd": null,
+        "likes": 10,
+        "comments": 1
+      },
+      "fb": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "ig": {
+        "views": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0
+      },
+      "notes": "Sincronizado automáticamente vía YouTube Data API v3"
+    },
     {
       "id": "yt-eo41YFiQbB0",
       "ytId": "eo41YFiQbB0",
@@ -19,7 +48,7 @@
       "date": "2026-12-29",
       "status": "NUEVO",
       "yt": {
-        "views": 1647,
+        "views": 1655,
         "stayed": null,
         "avd": null,
         "likes": 28,
@@ -48,7 +77,7 @@
       "date": "2026-12-26",
       "status": "NUEVO",
       "yt": {
-        "views": 5293,
+        "views": 5295,
         "stayed": null,
         "avd": null,
         "likes": 50,
@@ -311,7 +340,7 @@
       "date": "2026-12-06",
       "status": "PUBLICADO YT",
       "yt": {
-        "views": 1083,
+        "views": 1084,
         "stayed": null,
         "avd": 40.9,
         "likes": 4,
@@ -398,7 +427,7 @@
       "date": "2026-12-01",
       "status": "RÉCORD",
       "yt": {
-        "views": 2540,
+        "views": 2542,
         "stayed": 62.1,
         "avd": 65.5,
         "likes": 27,
@@ -597,7 +626,7 @@
       "date": "2026-11-21",
       "status": "NUEVO",
       "yt": {
-        "views": 172,
+        "views": 174,
         "stayed": null,
         "avd": null,
         "likes": 7,
